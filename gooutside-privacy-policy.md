@@ -52,4 +52,6 @@ We may update this Privacy Policy from time to time to reflect changes in the ap
 
 ## 9. Contact Us
 
-If you have any questions about this Privacy Policy or GoOutside's privacy practices, please contact: support@lafaspot.com
+
+### 11. Contact Us
+If you have any questions or concerns about this Privacy Policy or Folio's privacy practices, please contact the developer at support@lafaspot.com.
