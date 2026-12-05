@@ -52,6 +52,4 @@ We may update this Privacy Policy from time to time to reflect changes in the ap
 
 ## 9. Contact Us
 
-If you have any questions about this Privacy Policy or GoOutside's privacy practices, please contact:
-
-- **Email:** lafaspot@gmail.com
+If you have any questions about this Privacy Policy or GoOutside's privacy practices, please contact: support@lafaspot.com
